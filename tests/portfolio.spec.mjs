@@ -26,6 +26,7 @@ test('responsive production page, assets, keyboard and navigation', async ({ pag
   await expect(page.locator('#projects article').first()).toContainText('ReviewPilot AI');
   await expect(page.getByRole('link', { name: 'Try demo' })).toHaveAttribute('href', 'https://reviewpilot-ai-sigma.vercel.app/demo/editor');
   await expect(page.locator('#github-metrics')).toContainText('Public repositories');
+  await expect(page.getByRole('link', { name: '+91 9251399133' })).toHaveAttribute('href', 'tel:+919251399133');
   await expect(page.locator('#github-repos')).toContainText('ReviewPilot AI');
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(await page.evaluate(() => innerWidth));
   for (const image of await page.locator('img').all()) {
