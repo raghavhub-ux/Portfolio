@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://khush-raghav-dev.khush-raghav-25cse.chatgpt.site/sitemap.xml
