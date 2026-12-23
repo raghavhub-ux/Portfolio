@@ -1,0 +1,28 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "description": "A responsive personal portfolio showcasing my web development projects, technical skills and interest in quantum computing. I am a computer science student at BML Munjal University and open to software development internships.",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs dist",
+    "lint": "node --check portfolio.js && node --check scripts/build.mjs && node --check scripts/serve.mjs && node --check tests/portfolio.spec.mjs",
+    "test": "npm run build && playwright test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/raghavhub-ux/Portfolio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/raghavhub-ux/Portfolio/issues"
+  },
+  "homepage": "https://github.com/raghavhub-ux/Portfolio#readme",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1"
+  },
+  "private": true
+}
